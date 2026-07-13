@@ -1,0 +1,193 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+font-family:Arial;
+}
+
+header{
+
+height:60px;
+
+background:#1d4ed8;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 20px;
+
+color:white;
+
+}
+
+.workspace{
+
+flex:1;
+
+display:flex;
+
+}
+
+#explorer{
+
+width:250px;
+
+background:#1f2937;
+
+color:white;
+
+padding:15px;
+
+overflow:auto;
+
+}
+
+#editor{
+
+flex:1;
+
+padding:10px;
+
+}
+
+#preview{
+
+width:400px;
+
+background:#f3f4f6;
+
+padding:10px;
+
+}
+
+textarea{
+
+width:100%;
+
+height:100%;
+
+font-family:Consolas;
+
+font-size:15px;
+
+}
+
+iframe{
+
+width:100%;
+
+height:90%;
+
+background:white;
+
+border:1px solid #ccc;
+
+}
+
+footer{
+
+height:60px;
+
+display:flex;
+
+padding:10px;
+
+gap:10px;
+
+background:#e5e7eb;
+
+}
+
+footer input{
+
+flex:1;
+
+padding:10px;
+
+font-size:16px;
+
+}
+
+.project-file {
+    padding: 6px 4px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.project-file:hover {
+    background: #374151;
+}
+
+#editorTabs {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: #111827;
+    overflow-x: auto;
+}
+
+.editor-tab {
+    height: 38px;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    background: #1f2937;
+    color: #d1d5db;
+    cursor: pointer;
+    border-right: 1px solid #374151;
+}
+
+.editor-tab:hover {
+    background: #374151;
+}
+
+.editor-tab.active {
+    background: #0f172a;
+    color: white;
+    border-top: 2px solid #2563eb;
+}
+
+.project-file.active {
+    background: #2563eb;
+    color: white;
+}
+
+#codeEditor {
+    height: calc(100% - 38px);
+}
+
+#editorTabs {
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    background: #111827;
+}
+
+.editor-tab {
+    display: flex;
+    align-items: center;
+    min-width: 100px;
+    height: 38px;
+    padding: 0 15px;
+    color: white;
+    background: #1f2937;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.editor-tab.active {
+    background: #374151;
+    border-top: 3px solid #2563eb;
+    color: white;
+}
+

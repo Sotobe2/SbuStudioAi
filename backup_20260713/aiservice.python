@@ -1,0 +1,16 @@
+class AIService:
+
+    def generate_project_plan(self, prompt):
+
+        return {
+            "title": prompt,
+            "project_type": "website",
+            "frontend": "html",
+            "backend": "python",
+            "database": "sqlite",
+            "pages": [
+                "Home",
+                "About",
+                "Contact"
+            ]
+        }

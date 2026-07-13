@@ -1,0 +1,17 @@
+alert("Dashboard Loaded");
+
+const user = JSON.parse(localStorage.getItem("indoor360User"));
+
+console.log(user);
+
+if (user) {
+
+    document.getElementById("welcomeName").textContent = user.name;
+
+    document.getElementById("userType").textContent = user.accountType;
+
+}
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SBU Studio AI</title>
+
+<link rel="stylesheet" href="projectdashboard.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+SBU Studio AI
+
+</div>
+
+<div>
+
+<button id="newProject">New Project</button>
+
+<button id="generateAI">
+
+Generate
+
+</button>
+
+</div>
+
+</header>
+
+<div class="workspace">
+
+<aside id="explorer">
+
+<h3>Explorer</h3>
+
+<ul id="projectTree">
+
+</ul>
+
+</aside>
+
+<main id="editor">
+
+<h3>Editor</h3>
+
+<div id="editorTabs"></div>
+
+<textarea id="codeEditor"></textarea>
+
+</main>
+
+<aside id="preview">
+
+<h3>Preview</h3>
+
+<iframe id="livePreview"></iframe>
+
+</aside>
+
+</div>
+
+<footer>
+
+<input
+
+id="prompt"
+
+placeholder="Ask SBU Studio AI..."
+
+>
+
+<button onclick="sendPrompt()">
+
+Send
+
+</button>
+
+</footer>
+
+<script src="projectdashboard.js"></script>
+
+</body>
+
+</html>
+
